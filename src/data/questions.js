@@ -1,5 +1,5 @@
 export const CONFIRMED_REQUIREMENTS = [
-  { area: 'Business divisions', requirement: 'Honda, Ivolos, Solar, Cummins' },
+  { area: 'Business divisions', requirement: 'Honda, Solar, Cummins, Others' },
   { area: 'Branches', requirement: 'All four divisions operate under the same branches' },
   { area: 'Customer', requirement: 'One customer can have multiple brands and products' },
   { area: 'Product tracking', requirement: 'Serial numbers mandatory for all products' },

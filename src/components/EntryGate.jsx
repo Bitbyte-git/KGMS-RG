@@ -91,7 +91,6 @@ export default function EntryGate({ totalQuestions, onEnter, theme, onToggleThem
             <h1 className="brand-title">KGMS-RG Clarification</h1>
             <div className="brand-badges">
               <span className="badge-pill">Honda</span>
-              <span className="badge-pill">Ivolos</span>
               <span className="badge-pill">Solar</span>
               <span className="badge-pill">Cummins</span>
             </div>
